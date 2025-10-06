@@ -1,0 +1,409 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background: #4b2c6a; /* Morado oscuro */
+  color: #fff;
+  line-height: 1.6;
+  text-align: center;
+}
+
+/* Pantalla de inicio */
+.pantalla-inicio {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background: #4b2c6a;
+  color: white;
+  padding: 20px;
+  text-align: center;
+  font-family: 'Poppins', sans-serif;
+}
+
+.logo-inicio {
+  width: 220px;
+  height: auto;
+  margin-bottom: 25px;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+  animation: fadeIn 1.2s ease;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: scale(0.9); }
+  to { opacity: 1; transform: scale(1); }
+}
+
+.pantalla-inicio h1 {
+  font-family: 'Dancing Script', cursive;
+  font-size: 2.8rem;
+  margin-bottom: 20px;
+  text-shadow: 1px 1px 4px rgba(0, 0, 0, 0.3);
+}
+
+.pantalla-inicio p {
+  font-size: 1.3rem;
+  margin-bottom: 30px;
+  max-width: 600px;
+  line-height: 1.5;
+}
+
+.btn-ingresar {
+  background: linear-gradient(135deg, #ff6b9d, #ff8fb1);
+  color: white;
+  border: none;
+  padding: 15px 40px;
+  font-size: 1.3rem;
+  border-radius: 50px;
+  cursor: pointer;
+  font-family: 'Poppins', sans-serif;
+  font-weight: 600;
+  box-shadow: 0 6px 20px rgba(255, 107, 157, 0.5);
+  transition: all 0.3s ease;
+}
+
+.btn-ingresar:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 25px rgba(255, 107, 157, 0.7);
+}
+
+/* Contenido de la tarjeta */
+.contenido-tarjeta {
+  display: none;
+}
+
+.container {
+  max-width: 850px;
+  margin: 0 auto;
+  padding: 25px;
+}
+
+/* Panel genérico */
+.panel {
+  background: rgba(255, 255, 255, 0.12);
+  border-radius: 20px;
+  padding: 28px;
+  margin-bottom: 32px;
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.3);
+  transition: transform 0.2s;
+}
+
+.panel:hover {
+  transform: translateY(-2px);
+}
+
+.panel h2 {
+  color: #ffd700;
+  margin-bottom: 20px;
+  font-size: 1.8rem;
+  font-family: 'Dancing Script', cursive;
+}
+
+/* Encabezado */
+header h1 {
+  font-family: 'Dancing Script', cursive;
+  font-size: 2.8rem;
+  color: #ffd700;
+  margin-bottom: 20px;
+}
+
+.foto-cumpleañera {
+  width: 180px;
+  height: 180px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 5px solid #ffafc9;
+  margin: 0 auto 20px;
+  display: block;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.4);
+}
+
+/* Panel de frase especial */
+.panel-frase {
+  background: rgba(255, 255, 255, 0.12);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 215, 0, 0.3);
+  border-radius: 22px;
+  padding: 30px 25px;
+  margin: 25px auto 35px;
+  max-width: 700px;
+  position: relative;
+  overflow: hidden;
+}
+
+.frase-principal {
+  font-family: 'Dancing Script', cursive;
+  font-size: 1.8rem;
+  color: white;
+  line-height: 1.5;
+  margin-bottom: 20px;
+  text-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
+}
+
+.frase-secundaria {
+  font-family: 'Poppins', sans-serif;
+  font-weight: 700;
+  font-size: 1.4rem;
+  color: #ffd700;
+  margin-top: 10px;
+  animation: glow 2s infinite alternate;
+}
+
+@keyframes glow {
+  from { text-shadow: 0 0 8px rgba(255, 215, 0, 0.6); }
+  to   { text-shadow: 0 0 20px rgba(255, 215, 0, 1), 0 0 30px rgba(255, 215, 0, 0.8); }
+}
+
+.sparkles {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  z-index: 0;
+}
+
+.sparkle {
+  position: absolute;
+  font-size: 1.2rem;
+  opacity: 0;
+  animation: floatSparkle 4s infinite ease-in-out;
+}
+
+.sparkle:nth-child(1) { top: 20%; left: 10%; animation-delay: 0s; }
+.sparkle:nth-child(2) { top: 40%; left: 90%; animation-delay: 1s; }
+.sparkle:nth-child(3) { top: 70%; left: 15%; animation-delay: 2s; }
+.sparkle:nth-child(4) { top: 30%; left: 80%; animation-delay: 0.5s; }
+.sparkle:nth-child(5) { top: 60%; left: 5%; animation-delay: 1.5s; }
+
+@keyframes floatSparkle {
+  0%, 100% { opacity: 0; transform: translateY(0) rotate(0deg); }
+  50% { opacity: 1; transform: translateY(-20px) rotate(180deg); }
+}
+
+/* Temporizador */
+.temporizador {
+  display: flex;
+  justify-content: center;
+  gap: 18px;
+  flex-wrap: wrap;
+  margin-top: 20px;
+}
+
+.temporizador div {
+  background: linear-gradient(135deg, #ff6b9d, #ff8fb1);
+  color: white;
+  padding: 16px 10px;
+  border-radius: 16px;
+  min-width: 95px;
+  font-family: 'Poppins', sans-serif;
+  font-weight: 700;
+  box-shadow: 0 6px 12px rgba(214, 48, 123, 0.3);
+  text-align: center;
+}
+
+.temporizador span {
+  font-size: 2rem;
+  display: block;
+}
+
+/* Botones */
+.btn-ubicacion {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  margin-top: 16px;
+  padding: 13px 28px;
+  border-radius: 50px;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 1.05rem;
+  background: #4a69bd;
+  color: white !important;
+  transition: all 0.3s;
+}
+
+.btn-ubicacion:hover {
+  background: #1e3799;
+  transform: translateY(-2px);
+}
+
+/* Botón animado para formulario */
+.btn-formulario {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  margin-top: 20px;
+  padding: 16px 36px;
+  background: linear-gradient(135deg, #ff6b9d, #ff8fb1);
+  color: white !important;
+  text-decoration: none;
+  font-weight: 700;
+  font-size: 1.15rem;
+  border-radius: 60px;
+  box-shadow: 0 8px 25px rgba(255, 107, 157, 0.4);
+  transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+  font-family: 'Poppins', sans-serif;
+  position: relative;
+  overflow: hidden;
+  z-index: 1;
+}
+
+.btn-formulario::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 200%;
+  height: 100%;
+  background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.4), transparent);
+  transition: 0.7s;
+  z-index: -1;
+}
+
+.btn-formulario:hover {
+  transform: translateY(-6px) scale(1.03);
+  box-shadow: 0 12px 30px rgba(255, 107, 157, 0.6);
+  background: linear-gradient(135deg, #ff5c8a, #ff7fb8);
+}
+
+.btn-formulario:hover::before {
+  left: 100%;
+}
+
+.btn-formulario i {
+  font-size: 1.6rem;
+  min-width: 28px;
+}
+
+/* QR */
+.qr {
+  width: 160px;
+  height: 160px;
+  margin: 15px auto;
+  display: block;
+  border-radius: 12px;
+  border: 2px solid #f0f0f0;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.pago p {
+  margin: 14px 0 8px;
+  font-size: 1.05rem;
+  color: #fff;
+}
+
+/* Cronograma */
+.cronograma ul {
+  list-style: none;
+  max-width: 600px;
+  margin: 20px auto 0;
+  padding: 0;
+}
+
+.cronograma li {
+  background: rgba(255, 255, 255, 0.15);
+  margin: 12px 0;
+  padding: 14px;
+  border-radius: 14px;
+  border-left: 4px solid #ffd700;
+  font-size: 1.1rem;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+  text-align: center;
+  color: #fff;
+}
+
+/* Footer */
+footer {
+  padding-top: 10px;
+  font-size: 1.15rem;
+  color: #ffd700;
+  font-weight: 500;
+  line-height: 1.5;
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+  .container { padding: 18px; }
+  .logo-inicio { width: 180px; }
+  header h1, .frase-principal { font-size: 1.6rem; }
+  .frase-secundaria { font-size: 1.2rem; }
+  .temporizador div { min-width: 80px; padding: 14px 8px; }
+  .temporizador span { font-size: 1.6rem; }
+  .panel { padding: 22px 18px; }
+  .btn-ingresar,
+  .btn-ubicacion,
+  .btn-formulario {
+    width: 90%;
+    justify-content: center;
+  }
+}
+
+
+/* Dress Code */
+.dresscode {
+  background: rgba(255, 255, 255, 0.12);
+  backdrop-filter: blur(10px);
+  border-radius: 20px;
+  padding: 28px;
+  margin-bottom: 32px;
+  border: 1px solid rgba(255, 215, 0, 0.25);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.3);
+  position: relative;
+}
+
+.dresscode h2 {
+  color: #ffd700;
+  margin-bottom: 16px;
+  font-size: 1.8rem;
+  font-family: 'Dancing Script', cursive;
+}
+
+.dresscode p {
+  font-size: 1.15rem;
+  color: white;
+  line-height: 1.5;
+}
+
+.dresscode-icon {
+  font-size: 3.5rem;
+  color: #ffd700;
+  margin-top: 20px;
+  display: block;
+  text-shadow: 0 0 10px rgba(255, 215, 0, 0.5);
+  animation: pulse 2s infinite;
+}
+
+@keyframes pulse {
+  0% { transform: scale(1); }
+  50% { transform: scale(1.1); }
+  100% { transform: scale(1); }
+}
+
+
+/* Imagen de Dress Code */
+.dresscode-img {
+  width: 200px;
+  height: auto;
+  margin: 20px auto;
+  display: block;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+  animation: fadeInUp 1s ease;
+}
+
+@keyframes fadeInUp {
+  from { opacity: 0; transform: translateY(20px); }
+  to   { opacity: 1; transform: translateY(0); }
+}

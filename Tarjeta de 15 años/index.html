@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>¡Felicidades Sheila Mia! - 15 Años</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+<body>
+
+  <!-- Pantalla de inicio con logo -->
+  <div id="pantalla-inicio" class="pantalla-inicio">
+    <img src="img/logo-inicio.png" alt="Sheila Mia XV" class="logo-inicio" />
+    <h1>🎉 ¡Sheila Mia cumple 15 años! 🎉</h1>
+    <p>Quiero compartir este momento contigo</p>
+    <button id="btn-ingresar" class="btn-ingresar">✨ Ingresar a la fiesta ✨</button>
+  </div>
+
+  <!-- Contenido principal (oculto al inicio) -->
+  <div id="contenido-tarjeta" class="contenido-tarjeta" style="display: none;">
+    <div class="container">
+
+      <!-- Encabezado -->
+      <header>
+        <h1>¡Sheila Mia cumple 15 años!</h1>
+        <img src="img/sheila.jpg" alt="Sheila Mia" class="foto-cumpleañera" />
+      </header>
+
+      <!-- Panel con frase y brillos -->
+      <section class="panel-frase panel">
+        <p class="frase-principal">
+          Quince años de vida, de risas, de aprendizajes…<br>
+          y hoy, con gratitud, doy el siguiente paso<br>
+          acompañada de quienes más quiero.
+        </p>
+        <p class="frase-secundaria">✨ Hoy brillo… y tú conmigo. ✨</p>
+        <div class="sparkles">
+          <span class="sparkle">✨</span>
+          <span class="sparkle">💫</span>
+          <span class="sparkle">🌟</span>
+          <span class="sparkle">✨</span>
+          <span class="sparkle">⭐</span>
+        </div>
+      </section>
+
+      <!-- Temporizador -->
+      <section class="countdown panel">
+        <h2>⏳ ¡Falta poco para los 15 de Sheila! 🎉</h2>
+        <div class="temporizador" id="temporizador">
+          <div><span id="dias">00</span> Días</div>
+          <div><span id="horas">00</span> Horas</div>
+          <div><span id="minutos">00</span> Minutos</div>
+          <div><span id="segundos">00</span> Segundos</div>
+        </div>
+      </section>
+
+      <!-- Detalles del evento -->
+      <section class="detalles panel">
+        <h2>📍 Te invitamos a celebrar este día tan especial</h2>
+        <p><strong>📅 Fecha:</strong> Sábado, 13 de diciembre de 2025</p>
+        <p><strong>🕕 Hora:</strong> 21:00 hs</p>
+        <p><strong>🏡 Lugar:</strong> Salón Salomé, Ciudad de San Luis</p>
+        <p><strong>✅ El salón cuenta con:</strong> Estacionamiento propio y Seguridad Privada</p>
+        <a href="https://www.google.com/maps?q=salon+salome+san+luis" target="_blank" class="btn-ubicacion">🗺️ Ver ubicación</a>
+      </section>
+
+      <!-- Confirmación -->
+      <section class="confirmacion panel">
+
+        <h2>📩 ¿Vendrás a la fiesta?</h2>
+        <p>Por Favor confirmar tu asistencia antes del 01 de diciembre del 2025</p>
+        <a href="https://docs.google.com/forms/d/e/1FAIpQLSff_EobaJ_elzLvjokgmXiayn09pUo-V_mjsO59Oq7MxPCAww/viewform?usp=header"
+           target="_blank" class="btn-formulario">
+          <i class="fas fa-check-circle"></i> Confirmar Asistencia
+        </a>
+      </section>
+
+      <!-- Pago con QR -->
+      <section class="pago panel">
+        <h2>💳 Pago de la tarjeta</h2>
+        <p>Escanea el código QR para realizar el pago con Modo:</p>
+        <img src="img/qr-pago.png" alt="Código QR para pago" class="qr" />
+        <p>Escanea el código QR para realizar el pago a Billetera Virtual:</p>
+        <img src="img/qr-billetera-virtual-pago.png" alt="Código QR para pago" class="qr" />
+      </section>
+
+
+<!-- Dress Code -->
+<section class="dresscode panel">
+  <h2>👗 Dress Code: Elegante Sport</h2>
+  <p>Queremos verte radiante en este día tan especial.<br>
+     <strong>¡Elegante Sport para brillar conmigo!</strong></p>
+  <img src="img/dresscode.png" alt="Dress Code: Elegante Sport" class="dresscode-img" />
+</section>
+
+
+      <!-- Cronograma -->
+      <section class="cronograma panel">
+        <h2>🗓️ Cronograma de este momento maravilloso</h2>
+        <ul>
+          <li>21:00 – Recepción y bienvenida</li>
+          <li>22:00 – Ingreso de Sheila</li>
+          <li>22:30 – Fotos, Cena y Brindis</li>
+          <li>00:00 – Vals</li>
+          <li>00:45 – Fiesta y música</li>
+          <li>04:45 – Final de la Fiesta</li>
+        </ul>
+      </section>
+
+      <!-- Pie -->
+      <footer>
+        <p>¡Tu presencia es el mejor regalo, pero si quieres darme algo más, puedes hacerlo por este medio. 💖</p>
+      </footer>
+    </div>
+  </div>
+
+  <!-- Audio (muted al inicio) -->
+  <audio id="musica-fiesta" loop muted>
+    <source src="audio/musica-fiesta.mp3" type="audio/mpeg">
+  </audio>
+
+  <script src="script.js"></script>
+</body>
+</html>
